@@ -11,11 +11,12 @@
 
     <ul>
         {% for filme in filmes %}
-            <li>{{ filme.titulo }}<br>{{ filme.diretor }}<br>{{ filme.nota }}</li>
+            <li>Titulo: {{ filme.titulo }}<br>Diretor: {{ filme.diretor }}<br>Nota: {{ filme.nota }} - <a href="{% url 'filme_update' filme.pk %}">Editar</a></li>
         {% empty %}
             <li>Nenhum filme cadastrado.</li>
         {% endfor %}
     </ul>
+    <a href="{% url 'filme_create' %}">Adicionar Novo Filme</a> 
 
 </body>
 </html>
